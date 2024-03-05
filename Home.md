@@ -8,7 +8,7 @@
 
 Hakemisto | Polku
 -- | --
-Data | C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data
+Data | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
 
 
 <p>Asennuksen jälkeen tehdään palomuurisääntö, joka sallii liikenteen 
