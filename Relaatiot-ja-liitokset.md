@@ -35,3 +35,5 @@ Monta-moneen relaatiot ovat mahdollisia ja jopa sallittuja monissa SQL-toteutuks
 Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinnumeroa ei voi kirjoittaa `Liittymä`-tauluun toistamiseen, koska se on olta taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu `Puhelimen käyttäjä`, joka käyttää viiteavaimina sekä `Puhelinnumero`a että `TyöntekijäID`:tä.
 
 ![kuva](https://github.com/daekkis/SQLServerAsennus/assets/156065221/93e82981-1eb3-4a2d-a4f1-47bf4d19ee89)
+
+Taulussa tiedot ova viiteavaimina, jolloin alkuperäisten taulujen perusavainrakennetta ei tarvinnut muuttaa. Jos tauluissa on jo syötettyjä tietoja, perusavainmuutokset eivät yleensä enää onnistu.
