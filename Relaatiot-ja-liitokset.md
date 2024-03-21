@@ -26,4 +26,22 @@ Yhdistämisen jälkeen tilanne on tämä:
 
 ![kuva](https://github.com/daekkis/SQLServerAsennus/assets/156065221/db467a39-8196-4b1d-ae9f-aa74307b6640)
 
-## 
+## Monta-moneen-relaatio
+
+Monta-moneen relaatiot ovat mahdollisia ja jopa sallittuja monissa SQL-toteutuksissa. Hyvä tapa on kuitenkin hankkiutua niistä eroon purkamalla relaatio kahdeksi yksi-moneen relaatioksi. Esimerkissä työntekijällä voi olla monta puhelinta, mutta yhtä puhelinta ei voi käyttää useampi henkilö:
+
+image
+
+Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinnumeroa ei voi kirjoittaa Liittymä-tauluun toistamiseen, koska se on olta taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu Puhelimen käyttäjä, joka käyttää viiteavaimina sekä Puhelinnumeroa että TyöntekijäID:tä.
+
+image
+Pages 2
+
+[Home](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki)
+
+    [Relaatiot ja liitokset](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset)
+        [Relaatiot](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset#relaatiot)
+        [Yksi-yhteen relaatio](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset#yksi-yhteen-relaatio)
+        [Monta-moneen-relaatio](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset#monta-moneen-relaatio)
+
+Clone this wiki locally
