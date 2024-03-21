@@ -30,18 +30,8 @@ Yhdistämisen jälkeen tilanne on tämä:
 
 Monta-moneen relaatiot ovat mahdollisia ja jopa sallittuja monissa SQL-toteutuksissa. Hyvä tapa on kuitenkin hankkiutua niistä eroon purkamalla relaatio kahdeksi yksi-moneen relaatioksi. Esimerkissä työntekijällä voi olla monta puhelinta, mutta yhtä puhelinta ei voi käyttää useampi henkilö:
 
-image
+![kuva](https://github.com/daekkis/SQLServerAsennus/assets/156065221/677525ed-1a85-4aa0-bb27-3b3ce0005bdd)
 
-Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinnumeroa ei voi kirjoittaa Liittymä-tauluun toistamiseen, koska se on olta taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu Puhelimen käyttäjä, joka käyttää viiteavaimina sekä Puhelinnumeroa että TyöntekijäID:tä.
+Kuvassa on määritelty monta-moneen liitos. Todellisuudessa samaa puhelinnumeroa ei voi kirjoittaa `Liittymä`-tauluun toistamiseen, koska se on olta taulun perusavaintietona ainutkertainen. Yhtenä ratkaisuna voisi tehdä siten, että perusavain muodostuisi puhelinnumerosta ja työntekijäID:sta. Yleisin ratkaisu on kuitenkin tehdä uusi taulu `Puhelimen käyttäjä`, joka käyttää viiteavaimina sekä `Puhelinnumero`a että `TyöntekijäID`:tä.
 
-image
-Pages 2
-
-[Home](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki)
-
-    [Relaatiot ja liitokset](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset)
-        [Relaatiot](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset#relaatiot)
-        [Yksi-yhteen relaatio](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset#yksi-yhteen-relaatio)
-        [Monta-moneen-relaatio](https://github.com/Raision-seudun-koulutuskuntayhtyma/SQLServerAsennus/wiki/Relaatiot-ja-liitokset#monta-moneen-relaatio)
-
-Clone this wiki locally
+![kuva](https://github.com/daekkis/SQLServerAsennus/assets/156065221/93e82981-1eb3-4a2d-a4f1-47bf4d19ee89)
