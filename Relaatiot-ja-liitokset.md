@@ -24,6 +24,6 @@ Seuraavassa esimerkissä yhdellä työntekijälle on yksi työnimike. Relaatio o
 
 Yhdistämisen jälkeen tilanne on tämä:
 
-
 ![kuva](https://github.com/daekkis/SQLServerAsennus/assets/156065221/db467a39-8196-4b1d-ae9f-aa74307b6640)
 
+## 
